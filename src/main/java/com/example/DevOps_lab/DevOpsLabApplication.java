@@ -18,4 +18,9 @@ public class DevOpsLabApplication {
 	public String home() {
 		return "<h1> Welcome to the DevOps</h1>";
 	}
+	
+	@GetMapping("/about")
+	public String about() {
+		return "<h1> Learning DevOps</h1>";		
+	}	
 }
